@@ -1,0 +1,12 @@
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+notebook==7.6.5
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+shap==0.54.1
+ipywidgets==8.1.9
